@@ -1,4 +1,4 @@
-# Running hands-free
+# Running terminal-free
 
 Initially I was running CMUS on a small netbook (my internal hostname: netbook.local) in an ssh session from my desktop. This was tedious because I had to keep the ssh session open which got in the way of doing other things like restarting my desktop and logging out. I'm now controlling CMUS using the web interface only when I need to. This is done by running cmus and cmus_app as detached processes which I can set up and then ignore.
 
